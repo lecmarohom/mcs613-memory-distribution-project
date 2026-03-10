@@ -1,0 +1,12 @@
+# Claude internal files
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Cached TSPLIB downloads (large files — re-downloaded on demand)
+tsplib_data/
